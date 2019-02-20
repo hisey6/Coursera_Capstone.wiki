@@ -8,16 +8,17 @@ For the purposes of this exercise, I will limit the scope to cities in Virginia.
 The Foursquare Data will be used on potential cities to check to see if a current ballpark already exists, and if not, where a good location for a new ball park might be. This will consider such things as distance to nearby restaurants and other venues.
 
 1.3.	City/Team Data
+
 1.3.1.	 Major League Teams
 
 There are currently no major league baseball teams operating in Virginia.
 
-1.3.1.	 Minor League Teams
+1.3.2.	 Minor League Teams
 
 I will scrape this Wikipedia page for a list of cities in Virginia with a Minor League team. 
 https://en.wikipedia.org/wiki/List_of_Minor_League_Baseball_leagues_and_teams#Alphabetical_team_listing
 
-1.3.2.	 Cities in Virginia
+1.3.3.	 Cities in Virginia
 
 I will use this Wikipedia page to scrape a list of cities in Virginia
 https://en.wikipedia.org/wiki/List_of_cities_and_counties_in_Virginia#List_of_independent_cities
